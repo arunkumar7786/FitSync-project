@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+statsmodels
+pillow>=10.0.0
